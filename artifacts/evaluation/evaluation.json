@@ -1,0 +1,64 @@
+{
+  "overall_char_accuracy": 0.9556,
+  "language_char_accuracy": {
+    "English": 1.0,
+    "Hindi": 0.8667,
+    "Chinese": 1.0
+  },
+  "samples": [
+    {
+      "id": 1,
+      "language": "English",
+      "code": "en",
+      "expected": "Invoice Number: INV-2451",
+      "predicted": "Invoice Number: INV-2451",
+      "char_accuracy": 1.0,
+      "image": "artifacts/evaluation/images/sample_01_en.png"
+    },
+    {
+      "id": 2,
+      "language": "English",
+      "code": "en",
+      "expected": "Total Amount: 189.75 USD",
+      "predicted": "Total Amount: 189.75 USD",
+      "char_accuracy": 1.0,
+      "image": "artifacts/evaluation/images/sample_02_en.png"
+    },
+    {
+      "id": 3,
+      "language": "Hindi",
+      "code": "hi",
+      "expected": "चालान संख्या: २४५१",
+      "predicted": "चालान संख्याः २४ ५१",
+      "char_accuracy": 0.9333,
+      "image": "artifacts/evaluation/images/sample_03_hi.png"
+    },
+    {
+      "id": 4,
+      "language": "Hindi",
+      "code": "hi",
+      "expected": "कुल राशि: १८९ रुपये",
+      "predicted": "कुल राशाः १८९ रपये",
+      "char_accuracy": 0.8,
+      "image": "artifacts/evaluation/images/sample_04_hi.png"
+    },
+    {
+      "id": 5,
+      "language": "Chinese",
+      "code": "ch_sim",
+      "expected": "发票编号：2451",
+      "predicted": "发票编号: 2451",
+      "char_accuracy": 1.0,
+      "image": "artifacts/evaluation/images/sample_05_ch_sim.png"
+    },
+    {
+      "id": 6,
+      "language": "Chinese",
+      "code": "ch_sim",
+      "expected": "总金额：189元",
+      "predicted": "总金额: 189元",
+      "char_accuracy": 1.0,
+      "image": "artifacts/evaluation/images/sample_06_ch_sim.png"
+    }
+  ]
+}

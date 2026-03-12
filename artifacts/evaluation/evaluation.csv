@@ -1,0 +1,7 @@
+id,language,code,expected,predicted,char_accuracy,image
+1,English,en,Invoice Number: INV-2451,Invoice Number: INV-2451,1.0,artifacts/evaluation/images/sample_01_en.png
+2,English,en,Total Amount: 189.75 USD,Total Amount: 189.75 USD,1.0,artifacts/evaluation/images/sample_02_en.png
+3,Hindi,hi,चालान संख्या: २४५१,चालान संख्याः २४ ५१,0.9333,artifacts/evaluation/images/sample_03_hi.png
+4,Hindi,hi,कुल राशि: १८९ रुपये,कुल राशाः १८९ रपये,0.8,artifacts/evaluation/images/sample_04_hi.png
+5,Chinese,ch_sim,发票编号：2451,发票编号: 2451,1.0,artifacts/evaluation/images/sample_05_ch_sim.png
+6,Chinese,ch_sim,总金额：189元,总金额: 189元,1.0,artifacts/evaluation/images/sample_06_ch_sim.png
